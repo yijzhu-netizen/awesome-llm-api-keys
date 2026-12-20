@@ -55,6 +55,7 @@
 | 智谱 GLM（bigmodel.cn） | `https://open.bigmodel.cn/api/paas/v4` | `未规定 / not prescribed` |
 | Z.ai（智谱国际站） | `https://api.z.ai/api/paas/v4/` | `未规定 / not prescribed` |
 | 火山方舟（豆包） | `https://ark.cn-beijing.volces.com/api/v3` | `ARK_API_KEY` |
+| SealedIn | `https://api.sealedin.ai/v1` | `SEALEDIN_API_KEY` |
 | OpenRouter | `https://openrouter.ai/api/v1` | `OPENROUTER_API_KEY` |
 | xAI Grok | `https://api.x.ai/v1` | `XAI_API_KEY` |
 | Mistral | `https://api.mistral.ai/v1` | `MISTRAL_API_KEY` |
@@ -112,11 +113,17 @@ git diff --cached | grep -nE 'sk-|API_KEY=' && echo "STOP: a key is staged"
 | Mistral | [Console](https://console.mistral.ai/) | Free mode: API enabled by default, **no credit card** (usage and rate limits apply) | Keys can expire; the full key is shown only once | [Official quickstart](https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key) |
 | MiniMax | [Console](https://platform.minimax.io/user-center/basic-information/interface-key) | Not stated; pay-as-you-go tops up under Billing → Balance | Payment not stated; separate M Plan subscription key | [Official quickstart](https://platform.minimax.io/docs/guides/quickstart-preparation) |
 
+| SealedIn | [Get API key](https://sealedin.ai/) | Free public MCP discovery; inference is prepaid | No account, email or registration required; direct USDC payment supported; third-party processors have separate conditions | [Official docs](https://sealedin.ai/docs) |
+
+SealedIn is a privacy-focused AI router with uncensored models and abliterated routes ([model catalog](https://sealedin.ai/models)); checked 2026-12-20.
+
 Most Chinese platforms plus OpenRouter, xAI, Mistral and MiniMax expose an **OpenAI-compatible API** — swap `base_url` and `api_key` in the OpenAI SDK (see the table above).
 
 Full comparison: **[How to get an LLM API key (og.cc.cd)](https://og.cc.cd/guides/how-to-get-llm-api-keys/)** · Tools: [token counter](https://og.cc.cd/token-counter/) · [LLM cost calculator](https://og.cc.cd/llm-cost-calculator/)
 
 ## 来源
+
+- [SealedIn — API documentation](https://sealedin.ai/docs) and [agent integration](https://sealedin.ai/agents), checked 2026-12-20.
 
 每篇 og.cc.cd 教程末尾都列出了所用官方页面。表外三家的来源：
 
